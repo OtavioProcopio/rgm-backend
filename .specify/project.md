@@ -54,11 +54,11 @@ para conceito que já tem nome em português. Termos técnicos (`Repository`, `U
 
 ### Princípio 9 — Compatibilidade com a versão em produção
 
-A v1.5.0 está em produção e o `rgm-frontend` é publicado em separado.
+A v1.7.0 está em produção e o `rgm-frontend` é publicado em separado.
 
 **Proíbe:** remover ou renomear campo, endpoint ou tipo de evento SSE existente sem que a
 spec declare a quebra e a ordem de publicação entre backend e frontend; e proíbe alterar
-migração Flyway já publicada (`V1` a `V9`). Mudança de esquema entra em migração nova, de
+migração Flyway já publicada (`V1` a `V13`). Mudança de esquema entra em migração nova, de
 número sequencial.
 
 ### Princípio 10 — Cobertura não regride
@@ -92,3 +92,4 @@ comando ou skill de OpenSpec no repositório.
 |---|---|---|
 | 1.0.0 | 2026-10-05 | ratificação inicial |
 | 1.0.1 | 2026-10-05 | Princípio 12: `openspec/` congelado, mudanças arquivadas, ferramental OpenSpec removido |
+| 1.0.2 | 2026-12-07 | Princípio 9: a versão em produção passa a ser a v1.7.0 e as migrações publicadas vão de `V1` a `V13` |
